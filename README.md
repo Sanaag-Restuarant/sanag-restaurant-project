@@ -43,11 +43,3 @@ Technologies Used
 * GitHub
 
 
-
-Future Work
-
-* Restaurant logo
-* Menu page improvements
-* Contact form
-* Image slideshow
-* Responsive design enhancements
