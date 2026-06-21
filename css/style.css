@@ -1,0 +1,19 @@
+body {
+   width: 100%;
+    background-color: bisque;
+
+}
+
+nav {
+    background-color: aqua;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+
+color: white;
+text-decoration: none;
+margin: 15px;
+font-weight: bold;
+}
